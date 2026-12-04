@@ -1,4 +1,4 @@
-"""1회차 실습: 관심 종목 여러 개를 한 번에 출력하기.  실행: python stock_report.py"""
+
 from app.stock import format_quote, get_quote
 
 MY_SYMBOLS = ["TSLA", "AAPL", "NVDA"]  # 내 관심 종목으로 바꿔 보세요

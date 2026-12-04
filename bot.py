@@ -1,11 +1,4 @@
-"""5회차 실습: @멘션 자유 질문을 추가합니다. TODO(1)(2) 를 채우세요.  (/stock · /briefing 은 4회차 정답 그대로)
-
-/stock · /briefing 명령 + @멘션 자유 질문에 답하는 슬랙 봇 (Socket Mode).
-
-/stock TSLA            → 2회차 주가 답장 (그대로)
-/briefing              → 4회차 출근길 브리핑 (그대로)
-@봇 오늘 우산 필요해?   → 5회차 AI 답장 (스레드로)
-"""
+# bot.py
 import re
 import sys
 

@@ -1,12 +1,4 @@
-"""[4회차 실습] TODO(1)(2) 를 채우세요.  점검: python check_04.py
 
-[4회차] 출근길 브리핑을 슬랙 웹훅으로 보냅니다. GitHub Actions 가 매일 아침 이 파일을 실행합니다.
-
-    python send_briefing.py --dry-run   # 전송 없이 터미널에 미리보기
-    python send_briefing.py             # 실제 전송 (.env 의 SLACK_WEBHOOK_URL)
-
-종료 코드: 성공 0, 실패 1  →  1 이면 GitHub Actions 화면에 빨간 X 로 표시됩니다.
-"""
 import argparse
 import logging
 import sys
