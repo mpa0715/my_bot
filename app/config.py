@@ -13,7 +13,7 @@ def get_env(name: str, default: str | None = None) -> str:
     """환경 변수 값을 돌려줍니다. 값이 비어 있으면 RuntimeError 를 냅니다."""
     value = os.getenv(name, default)
     if not value:
-        raise RuntimeError(...)
+        raise RuntimeError(f"환경 변수 {name}이 설정되지 않았습니다.")
     return value
 
 

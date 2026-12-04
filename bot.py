@@ -41,13 +41,11 @@ def clean_question(text: str | None) -> str:
 
 def mention_event(event, say):
     """@봇 으로 부르면 AI 가 답합니다. (이벤트는 Bolt 가 ack 를 대신 해 줍니다)"""
-    # TODO(1): clean_question 으로 멘션 표시를 지운 질문을 만드세요.
     question = clean_question(event.get("text"))
     thread = event.get("thread_ts") or event.get("ts")   # 질문한 메시지의 스레드에 답장
     if not question:
         say(text="무엇이 궁금하세요? 예) @봇 오늘 우산 필요해?", thread_ts=thread)
         return
-    # TODO(2): ask(question) 의 답을 say(text=..., thread_ts=thread) 로 한 번 답장하세요.
     say(text=ask(question), thread_ts=thread)
 
 

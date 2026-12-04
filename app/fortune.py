@@ -36,7 +36,7 @@ def zodiac_sign(month: int, day: int) -> str:
 def daily_fortune(sign: str, today: date | None = None) -> dict:
     """같은 날 + 같은 별자리 → 같은 운세 dict"""
     today = today or datetime.now(KST).date()
-    rng = random.Random(f"{today.isoformat()}-{sign}")  # ← 지금은 씨앗이 없어서 실행할 때마다 바뀜
+    rng = random.Random(f"{today.isoformat()}-{sign}")  # 같은 날짜와 별자리에는 동일한 운세 생성
     return {"sign": sign, "message": rng.choice(MESSAGES),
             "score": rng.randint(60, 100), "color": rng.choice(LUCKY)}
 
